@@ -2,9 +2,9 @@
   "county": "Kisii",
   "lat": -0.677,
   "lon": 34.767,
-  "timestamp": "2026-12-17T05:30:22.575912",
-  "rainfall_anomaly": 7.43,
-  "soil_moisture": 0.463,
+  "timestamp": "2026-12-17T12:45:56.736348",
+  "rainfall_anomaly": 24.05,
+  "soil_moisture": 0.601,
   "data_source": "simulated_realistic",
   "note": "Realistic simulation based on Kenya climate patterns"
 }
