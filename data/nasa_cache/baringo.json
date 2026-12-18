@@ -2,9 +2,9 @@
   "county": "Baringo",
   "lat": 0.467,
   "lon": 36.083,
-  "timestamp": "2026-12-18T12:24:50.066222",
-  "rainfall_anomaly": -0.09,
-  "soil_moisture": 0.263,
+  "timestamp": "2026-12-18T21:48:05.794746",
+  "rainfall_anomaly": -22.99,
+  "soil_moisture": 0.161,
   "data_source": "simulated_realistic",
   "note": "Realistic simulation based on Kenya climate patterns"
 }
