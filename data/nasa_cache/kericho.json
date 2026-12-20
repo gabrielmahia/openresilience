@@ -2,9 +2,9 @@
   "county": "Kericho",
   "lat": -0.183,
   "lon": 35.283,
-  "timestamp": "2026-12-20T04:37:54.013662",
-  "rainfall_anomaly": -5.45,
-  "soil_moisture": 0.365,
+  "timestamp": "2026-12-20T11:54:26.694453",
+  "rainfall_anomaly": -18.75,
+  "soil_moisture": 0.283,
   "data_source": "simulated_realistic",
   "note": "Realistic simulation based on Kenya climate patterns"
 }
