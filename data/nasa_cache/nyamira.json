@@ -2,9 +2,9 @@
   "county": "Nyamira",
   "lat": -0.567,
   "lon": 34.933,
-  "timestamp": "2026-12-19T21:06:07.095590",
-  "rainfall_anomaly": -11.99,
-  "soil_moisture": 0.299,
+  "timestamp": "2026-12-20T04:37:54.013662",
+  "rainfall_anomaly": 13.13,
+  "soil_moisture": 0.523,
   "data_source": "simulated_realistic",
   "note": "Realistic simulation based on Kenya climate patterns"
 }
