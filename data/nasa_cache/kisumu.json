@@ -2,9 +2,9 @@
   "county": "Kisumu",
   "lat": -0.091702,
   "lon": 34.767956,
-  "timestamp": "2026-12-22T00:19:17.121999",
-  "rainfall_anomaly": -4.23,
-  "soil_moisture": 0.419,
+  "timestamp": "2026-12-22T13:48:03.835741",
+  "rainfall_anomaly": 14.43,
+  "soil_moisture": 0.589,
   "data_source": "simulated_realistic",
   "note": "Realistic simulation based on Kenya climate patterns"
 }
