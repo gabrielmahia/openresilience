@@ -2,9 +2,9 @@
   "county": "Marsabit",
   "lat": 2.334,
   "lon": 37.988,
-  "timestamp": "2026-12-24T13:37:37.543753",
-  "rainfall_anomaly": -8.64,
-  "soil_moisture": 0.296,
+  "timestamp": "2026-12-24T22:40:35.981111",
+  "rainfall_anomaly": -12.87,
+  "soil_moisture": 0.174,
   "data_source": "simulated_realistic",
   "note": "Realistic simulation based on Kenya climate patterns"
 }
