@@ -2,9 +2,9 @@
   "county": "Turkana",
   "lat": 3.312,
   "lon": 35.564,
-  "timestamp": "2026-12-25T13:28:23.007223",
-  "rainfall_anomaly": -31.93,
-  "soil_moisture": 0.096,
+  "timestamp": "2026-12-25T22:40:55.989474",
+  "rainfall_anomaly": -19.22,
+  "soil_moisture": 0.218,
   "data_source": "simulated_realistic",
   "note": "Realistic simulation based on Kenya climate patterns"
 }
