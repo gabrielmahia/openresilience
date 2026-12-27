@@ -2,9 +2,9 @@
   "county": "Taita-Taveta",
   "lat": -3.316,
   "lon": 38.35,
-  "timestamp": "2026-12-27T12:57:50.732352",
-  "rainfall_anomaly": -29.49,
-  "soil_moisture": 0.112,
+  "timestamp": "2026-12-27T22:01:20.274004",
+  "rainfall_anomaly": -29.34,
+  "soil_moisture": 0.122,
   "data_source": "simulated_realistic",
   "note": "Realistic simulation based on Kenya climate patterns"
 }
