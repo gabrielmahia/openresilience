@@ -7,7 +7,7 @@ the context needed to work reliably in this repository.
 
 Water stress and drought monitoring. Data: NDMA. SMS alerts via Africa's Talking.
 
-**Live app:** https://openresilience.streamlit.app  
+**Live app:** https://wapimaji.streamlit.app  
 **Portfolio:** https://gabrielmahia.github.io
 
 ## Structure
